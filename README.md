@@ -19,6 +19,23 @@ An AI-powered e-commerce platform featuring intelligent agents that enhance the 
 - **Chatbot** - Conversational AI for customer support and product inquiries
 - **Refund Agent** - Automated refund processing and dispute resolution
 
+### 🧩 **Selective Decoder Routing**
+Research focused on deciding when correlated matching can provide a better surface-code decoding outcome than PyMatching. The project uses hardware-derived syndrome data and evaluates machine-learning routers, including logistic regression, random forest, XGBoost, and a variational quantum classifier, against a low-logical-error-rate and reduced-switching objective.
+
+### 🖼️ **MACCO Vision-Language Composition**
+Research on evaluating MACCO's ability to match images with captions while preserving object relationships, attributes, and word order. The work includes reproducing reported benchmark results, comparing MACCO measurements with published scores, and studying compositional understanding in vision-language models.
+
+---
+
+## 🛠️ Skillset
+
+- **Languages & Frameworks:** Python, machine learning, data analysis
+- **AI & ML:** Recommendation systems, sentiment analysis, conversational AI, classical and quantum model experimentation
+- **Quantum Computing:** Surface-code decoding research, PyMatching, correlated matching, routing methods
+- **Vision-Language Models:** Benchmark reproduction, multimodal composition, CLIP-based evaluation
+- **Software Development:** Autonomous agents, data-driven applications, reproducible experiments, debugging and testing
+- **Research:** Experimental design, result verification, documentation, and technical analysis
+
 ---
 
 ## 🔬 Future Interests & Areas of Exploration
